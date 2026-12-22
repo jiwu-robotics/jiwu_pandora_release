@@ -1,0 +1,12 @@
+{
+  "version": "3.0.2",
+  "platform": "ubuntu22.04-amd64",
+  "python": "3.12",
+  "artifacts": {
+    "deb": {
+      "name": "jiwu-pandora_3.0.2_amd64.deb",
+      "size": 468750864,
+      "sha256": "8621e7f8fd7baeff6d554bf08857797c063991300e31382849eb8adda6b4071b"
+    }
+  }
+}
